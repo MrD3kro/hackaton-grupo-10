@@ -83,7 +83,7 @@ No requiere instalación de dependencias ni procesos de compilación.
 1. Clona el repositorio:
 
    ```bash
-   git clone https://github.com/LauraGarciaAngel/rovent-hackathon.git
+   git clone https://github.com/MrD3kro/hackaton-grupo-10
    ```
 
 2. Accede a la carpeta del proyecto:
